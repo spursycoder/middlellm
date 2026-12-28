@@ -1,0 +1,43 @@
+{
+  "clean_json": {
+    "n": 100,
+    "valid_count": 100,
+    "compliance_pct": 100.0,
+    "p50_ms": 0.0185,
+    "p95_ms": 0.029,
+    "max_ms": 0.3982,
+    "green": 100,
+    "yellow": 0,
+    "red": 0
+  },
+  "markdown_wrapped": {
+    "n": 100,
+    "valid_count": 100,
+    "compliance_pct": 100.0,
+    "p50_ms": 0.1376,
+    "p95_ms": 0.2631,
+    "max_ms": 0.588,
+    "green": 0,
+    "yellow": 100,
+    "red": 0
+  },
+  "truncated_or_coerced": {
+    "n": 100,
+    "valid_count": 66,
+    "compliance_pct": 66.0,
+    "p50_ms": 0.1693,
+    "p95_ms": 0.2322,
+    "max_ms": 0.4109,
+    "green": 0,
+    "yellow": 66,
+    "red": 34
+  },
+  "overall": {
+    "n": 300,
+    "valid_count": 266,
+    "compliance_pct": 88.67,
+    "p50_ms": 0.0801,
+    "p95_ms": 0.2322,
+    "max_ms": 0.588
+  }
+}
